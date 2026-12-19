@@ -40,7 +40,7 @@
 // }
 
 const TILE = 50; // pattern size in pixels
-const GAP = 24; // extra gap in grid units
+const GAP = 25; // extra gap in grid units
 const P = 100 + GAP; // distance between repeated units (unit size + gap)
 const SIZE = TILE * (P / 100);
 
@@ -79,7 +79,7 @@ function buildTile(color) {
 }
 
 function applyBackground() {
-  const svg = buildTile('rgb(208, 204, 215)');
+  const svg = buildTile('rgba(56, 56, 121, 0.2)');
   document.querySelectorAll('.side').forEach(side => {
     side.style.backgroundImage = `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
     side.style.backgroundSize = `${2 * SIZE}px ${SIZE}px`;
