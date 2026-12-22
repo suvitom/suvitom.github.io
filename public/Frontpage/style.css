@@ -7,7 +7,7 @@ body {
   width: 100vw;
   height: 100vh;
   color: #2b2733;
-  font-size: 19px;
+  font-size: 17px;
   background-color: white;
   font-weight: 500;
   text-align: center;
@@ -31,7 +31,7 @@ body {
 
 button:hover {
   /* background-color: #693dcf; */
-  background-color: #85616a;
+  background-color: #563477;
 }
 
 button:hover #arrow {
@@ -47,7 +47,7 @@ button:hover #arrow {
 
 #btntext {
   grid-column: 2;
-  font-size: 19px;
+  font-size: 17px;
 }
 
 button {
@@ -57,7 +57,7 @@ button {
   border: none;
   letter-spacing: 1px;
   /* background-color: #512aac; */
-  background-color: #563477;
+  background-color: #85616a;
   color: white;
   width: 200px;
   display: grid;
@@ -69,7 +69,7 @@ button {
 }
 
 #btncontainer {
-  margin: 30px auto 50px;
+  margin: 30px auto 30px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -102,7 +102,7 @@ a:hover {
   border-radius: 4px;
   font-weight: 500;
   letter-spacing: 1px;
-  font-size: 21px;
+  font-size: 18px;
 }
 
 .language:hover {
@@ -112,7 +112,17 @@ a:hover {
 
 #imagecontainer {
   padding-bottom: 45px;
-  padding-top: 65px;
+  padding-top: 50px;
+}
+
+#imagebackground {
+  display: inline-block;
+  background-color: #dfd2ff;
+  border: 1px solid #d0cbe3;
+  box-shadow: 0 6px 20px rgba(60, 50, 100, 0.15);
+  border-radius: 7px;
+  overflow: hidden;
+  line-height: 0;
 }
 
 #photolink {
@@ -137,6 +147,11 @@ h1 {
   height: 100%;
 }
 
+#helsinkiphoto {
+  opacity: 0.7;
+  filter: contrast(130%);
+}
+
 @media screen and (max-width: 760px) {
   #blocks {
     grid-template-columns: 0fr 1fr 0fr;
@@ -144,7 +159,6 @@ h1 {
 
   #helsinkiphoto {
     width: 300px;
-    border-radius: 7px;
   }
 }
 
@@ -155,7 +169,6 @@ h1 {
 
   #helsinkiphoto {
     width: 400px;
-    border-radius: 7px;
   }
 }
 
@@ -166,17 +179,13 @@ h1 {
 
   #helsinkiphoto {
     width: 400px;
-    border-radius: 7px;
-    border: 1px solid #d0cbe3;
-    box-shadow: 0 6px 20px rgba(60, 50, 100, 0.15);
-    filter: saturate(0.8);
   }
 }
 
 @media screen and (max-width: 1000px) {
   #white {
     padding: 60px 40px 40px;
-    background-color: white;
+    background-color: #faf9fc;
   }
 }
 
@@ -185,9 +194,6 @@ h1 {
     z-index: 1;
     padding: 60px 90px 40px;
     background-color: #faf9fc;
-    /* box-shadow:
-      -8px 0 8px -2px white,
-      8px 0 8px -2px white; */
     box-shadow: 0 0 18px rgba(60, 50, 100, 0.12);
   }
 }

@@ -9,18 +9,23 @@ const photolink = document.getElementById('photolink');
 const images = {
   aleksanteri: {
     link: 'https://unsplash.com/@malyushev',
-    linkText: 'Aleksanteri II IMG: Victor Malyushev, unsplash.com',
+    linkText: 'Aleksanteri II (1894), Photo by: Victor Malyushev',
     filepath: 'Frontpage/images/Aleksanteri.jpg',
   },
   sibelius: {
     link: 'https://unsplash.com/@satususannas',
-    linkText: 'Sibelius Monument IMG: Satu Susanna, unsplash.com',
+    linkText: 'Sibelius Monument (1967), Photo by: Satu Susanna',
     filepath: 'Frontpage/images/Sibelius.jpg',
   },
   havisamanda: {
     link: 'https://unsplash.com/@megurine_nimu',
-    linkText: 'Havis Amanda IMG: nimu, unsplash.com',
+    linkText: 'Havis Amanda (1908), Photo by: nimu',
     filepath: 'Frontpage/images/HavisAmanda.jpg',
+  },
+  enlightenment: {
+    link: 'https://unsplash.com/@alamanga',
+    linkText: 'Enlightenment (2025), Photo by: Yanhao Fang',
+    filepath: 'Frontpage/images/Enlightenment.jpg',
   },
 };
 
@@ -69,7 +74,6 @@ const setTextContent = () => {
   div2.innerHTML = fi ? moreInfo_fi : moreInfo_en;
 
   const br1 = document.createElement('br');
-  const br2 = document.createElement('br');
 
   const a = createLink('wikipedia');
   const a2 = createLink('ham');
@@ -79,7 +83,7 @@ const setTextContent = () => {
 
   div1.classList.add('chaptr');
 
-  const elements = [div1, br1, div2, br2, a, a2];
+  const elements = [div1, br1, div2, a2, a];
   elements.forEach(element => chapters.appendChild(element));
 };
 
