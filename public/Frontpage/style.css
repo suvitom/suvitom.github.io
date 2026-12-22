@@ -6,7 +6,7 @@ body {
   overflow-x: hidden;
   width: 100vw;
   height: 100vh;
-  color: #212529;
+  color: #2b2733;
   font-size: 19px;
   background-color: white;
   font-weight: 500;
@@ -14,8 +14,9 @@ body {
 }
 
 .side {
-  background-position: center;
-  background-color: rgba(65, 77, 116, 0.318);
+  background-position: center top;
+  background-color: #dcd9ea;
+  /* background-color: rgba(65, 77, 116, 0.318); */
 }
 
 #sideRight {
@@ -78,18 +79,20 @@ button {
 
 #wikipedia,
 #ham {
-  text-decoration: none;
   padding-right: 7px;
   display: block;
   width: max-content;
   justify-self: center;
 }
 
-#wikipedia:hover,
-#photolink:hover,
-#ham:hover {
+a {
+  color: #442194;
+  text-decoration: none;
+}
+
+a:hover {
   cursor: pointer;
-  background-color: rgba(255, 255, 0, 0.192);
+  text-decoration: underline;
 }
 
 .language {
@@ -97,7 +100,6 @@ button {
   border-radius: 4px;
   font-weight: 500;
   letter-spacing: 1px;
-  color: black;
 }
 
 .language:hover {
@@ -121,7 +123,6 @@ h1 {
   letter-spacing: 2px;
   font-weight: 500;
   font-size: 29px;
-  color: rgb(62, 47, 71);
   font-variation-settings: 'wdth' 95;
 }
 
@@ -163,6 +164,8 @@ h1 {
   #helsinkiphoto {
     width: 400px;
     border-radius: 7px;
+    border: 1px solid #d0cbe3;
+    box-shadow: 0 6px 20px rgba(60, 50, 100, 0.15);
   }
 }
 
@@ -177,9 +180,10 @@ h1 {
   #white {
     z-index: 1;
     padding: 60px 90px 40px;
-    background-color: white;
-    box-shadow:
+    background-color: #faf9fc;
+    /* box-shadow:
       -8px 0 8px -2px white,
-      8px 0 8px -2px white;
+      8px 0 8px -2px white; */
+    box-shadow: 0 0 18px rgba(60, 50, 100, 0.12);
   }
 }

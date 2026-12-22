@@ -79,7 +79,8 @@ function buildTile(color) {
 }
 
 function applyBackground() {
-  const svg = buildTile('rgba(56, 56, 121, 0.2)');
+  // const svg = buildTile('rgba(56, 56, 121, 0.2)');
+  const svg = buildTile('#D0CCE3');
   document.querySelectorAll('.side').forEach(side => {
     side.style.backgroundImage = `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
     side.style.backgroundSize = `${2 * SIZE}px ${SIZE}px`;
